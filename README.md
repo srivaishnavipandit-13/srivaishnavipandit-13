@@ -1,4 +1,4 @@
-### Hi, I'm Sri Vaishnavi Pandit.k 👋
+### Hi, I'm  Vaishnavi Pandit 👋
 
 1st-year B.E. CSE (Data Science) undergraduate at DSATM, Bengaluru. Focused on building strong algorithmic foundations and applied AI systems.
 
